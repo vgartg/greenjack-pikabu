@@ -1,0 +1,1 @@
+var e=e=>`greenjack.${e}`;function t(t){try{return localStorage.getItem(e(t))??localStorage.getItem(`green-wave.${t}`)}catch{return null}}function n(t,n){try{n?localStorage.setItem(e(t),n):localStorage.removeItem(e(t)),localStorage.removeItem(`green-wave.${t}`)}catch{}r?.(e(t),n)}var r=null,i=e=>void(r=e);export{i as n,n as r,t};
